@@ -1,0 +1,2 @@
+# Projetos Python
+Pequenos projetos de Python. Fiz muitos destes projetos enquanto fazia o meu crash course de python, disponível no meu LinkdIn, para realmente aprender e por em prática o que estava a aprender.

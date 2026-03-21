@@ -1,2 +1,2 @@
 # Estudo
-Alguns códigos com o objetivo de entender certos conceitos. Alguns gerados por IA com comentários, outros feitos de forma autónoma por mim.
+Alguns projetos com o objetivo de entender certos conceitos. Alguns gerados por IA com comentários, outros feitos de forma autónoma por mim, mas todos com o mesmo objetivo, aprender e por em prática.
